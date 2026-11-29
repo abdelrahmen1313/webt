@@ -13,7 +13,7 @@
     "backend": "webview",
     "app": {
       "name": "webt",
-      "identifier": "com.example.webt"
+      "identifier": "com.edah.webt"
     }
   }
 }
