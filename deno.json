@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "lib": [
+      "deno.window",
+      "deno.desktop"
+    ]
+  },
+  "tasks": {
+    "build": "deno desktop --backend webview --output ./dist/webt main.ts",
+    "test": "deno test"
+  },
+  "desktop": {
+    "backend": "webview",
+    "app": {
+      "name": "webt",
+      "identifier": "com.example.webt"
+    }
+  }
+}
